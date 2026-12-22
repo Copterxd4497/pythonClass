@@ -41,4 +41,3 @@ vectically_vstack=np.vstack((a, b))
 
 print(horizontally_hstack, horizontally_hstack.shape)
 print(vectically_vstack, vectically_vstack.shape)
-
